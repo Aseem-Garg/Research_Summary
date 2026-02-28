@@ -1,0 +1,72 @@
+═══════════════════════════════════════════════════════════════
+  OLLAMA INSTALLATION CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+STEP 1: DOWNLOAD OLLAMA
+═══════════════════════════════════════════════════════════════
+[ ] Go to: https://ollama.ai/download/windows
+[ ] Click "Download for Windows"
+[ ] Save OllamaSetup.exe
+
+STEP 2: INSTALL OLLAMA
+═══════════════════════════════════════════════════════════════
+[ ] Run OllamaSetup.exe
+[ ] Click through installation wizard
+[ ] Wait for installation to complete
+[ ] Click "Finish"
+
+STEP 3: VERIFY INSTALLATION
+═══════════════════════════════════════════════════════════════
+[ ] Open NEW terminal (PowerShell)
+[ ] Run: ollama --version
+[ ] See version number (e.g., "ollama version 0.1.x")
+
+STEP 4: PULL MODEL
+═══════════════════════════════════════════════════════════════
+[ ] In terminal, run: ollama pull llama3:8b
+[ ] Wait for download (4.7GB, takes 5-10 minutes)
+[ ] See "success" message
+
+STEP 5: START OLLAMA SERVER
+═══════════════════════════════════════════════════════════════
+[ ] In terminal, run: ollama serve
+[ ] See "listening on 127.0.0.1:11434"
+[ ] KEEP THIS TERMINAL OPEN!
+
+STEP 6: TEST OLLAMA
+═══════════════════════════════════════════════════════════════
+[ ] Open NEW terminal (don't close the first one!)
+[ ] Run: ollama run llama3:8b "Hello"
+[ ] Get a response from the model
+
+STEP 7: RUN RESEARCH LLM
+═══════════════════════════════════════════════════════════════
+[ ] In the second terminal, run:
+    cd "Research LLM"
+    python run.py
+[ ] See "Access URL: http://128.0.0.1:5001"
+
+STEP 8: USE THE APP
+═══════════════════════════════════════════════════════════════
+[ ] Open browser
+[ ] Go to: http://128.0.0.1:5001
+[ ] Upload PDF files
+[ ] Click "Analyze Papers"
+[ ] Download reports
+
+═══════════════════════════════════════════════════════════════
+  YOU'RE DONE! 🎉
+═══════════════════════════════════════════════════════════════
+
+IMPORTANT NOTES:
+- Keep Terminal 1 open (ollama serve)
+- Use Terminal 2 for running the app
+- First analysis will be slower (model loads into memory)
+- Subsequent analyses are faster
+
+TROUBLESHOOTING:
+- "ollama not found" → Close and open NEW terminal
+- "Cannot connect" → Make sure "ollama serve" is running
+- Slow download → Be patient, 4.7GB takes time
+
+═══════════════════════════════════════════════════════════════
